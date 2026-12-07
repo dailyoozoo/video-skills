@@ -1,0 +1,108 @@
+{
+  "bottom_mode": "single_line",
+  "transition_duration": 0.14,
+  "audio_wav": "./audio/v01_master_15.5s.wav",
+  "output_mp4": "./output/news_v2_pro_15s.mp4",
+  "inspect_dir": "./build/inspect_v2",
+  "scenes": [
+    {
+      "duration": 2.4,
+      "type": "photo",
+      "path": "./assets/scene_01_hook.png",
+      "zoom": true,
+      "accent_color": "#F43F5E",
+      "title_line1": "第1幕：强反转/热梗标题",
+      "title_line2": "核心数据爆点（如暴涨40%）",
+      "bottom": [
+        {
+          "text": "简短单行解说，突出 ",
+          "color": "#E2E8F0"
+        },
+        {
+          "text": "核心数字/关键词",
+          "color": "#FACC15"
+        },
+        {
+          "text": " 抓眼球",
+          "color": "#E2E8F0"
+        }
+      ]
+    },
+    {
+      "duration": 2.6,
+      "type": "photo",
+      "path": "./assets/scene_02_evidence.png",
+      "zoom": true,
+      "accent_color": "#FACC15",
+      "title_line1": "第2幕：技术黑科技/原图实锤",
+      "title_line2": "一句话讲透反常识原理",
+      "bottom": [
+        {
+          "text": "原图局部高亮 + ",
+          "color": "#E2E8F0"
+        },
+        {
+          "text": "巨型指标数字",
+          "color": "#38BDF8"
+        }
+      ]
+    },
+    {
+      "duration": 4.4,
+      "type": "frame_seq",
+      "dir": "./assets/kline_bull_frames",
+      "accent_color": "#F43F5E",
+      "title_line1": "第3幕：高潮动态演示/纯上涨K线",
+      "title_line2": "（也支持 type: video 混剪真实 MP4）",
+      "bottom": [
+        {
+          "text": "主升浪垂直拉升至 ",
+          "color": "#E2E8F0"
+        },
+        {
+          "text": "最高点 +40%+",
+          "color": "#F43F5E"
+        }
+      ]
+    },
+    {
+      "duration": 3.7,
+      "type": "opinion_card",
+      "bg_image": "./assets/meme_watermark.jpg",
+      "bg_opacity": 0.16,
+      "title": "我的观点",
+      "accent_color": "#A855F7",
+      "title_line1": "最后一幕：抛出态度与互动问题",
+      "title_line2": "你怎么看这波行业变化？",
+      "lines": [
+        {
+          "text": "一句定调核心本质：",
+          "color": "#38BDF8"
+        },
+        {
+          "text": "① 第一条犀利判断（有数据支撑）",
+          "color": "#F8FAFC"
+        },
+        {
+          "text": "② 第二条反差视角或行业梗",
+          "color": "#FACC15"
+        },
+        {
+          "text": "③ 冷静提醒下一步关键验证点",
+          "color": "#E2E8F0"
+        }
+      ],
+      "disclaimer": "个人观点 · 仅供参考",
+      "bottom": [
+        {
+          "text": "我的观点：",
+          "color": "#FACC15"
+        },
+        {
+          "text": "一句话总结留给评论区讨论",
+          "color": "#E2E8F0"
+        }
+      ]
+    }
+  ]
+}

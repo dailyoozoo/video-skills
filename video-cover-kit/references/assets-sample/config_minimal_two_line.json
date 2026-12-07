@@ -1,0 +1,11 @@
+{
+  "headline": ["云端算力断网", "黄仁勋离场之后"],
+  "accent": "#B8FF3E",
+  "text_primary": "#FAFDFF",
+  "veil_mode": "soft",
+  "veil_strength": 1.0,
+  "veil_dark": "#090A0F",
+  "text_stroke_ratio": 0.0042,
+  "text_stroke_color": "#05080F",
+  "landscape_focus": 0.54
+}
