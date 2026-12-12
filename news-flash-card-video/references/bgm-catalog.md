@@ -95,3 +95,52 @@
 | **C-06** | `《C-06 深沉低音危机预警》9.7s-信贷专用.mp3` | 9.7s · 44.1kHz | 压迫感低频脉冲 + 电影重低音冲击，警示意味极强 | 信贷暴雷/抽贷预警、征信查询过多风险、高息网贷/中介骗局揭秘 | `1S9U_TRX3JNAGUYLn6dovN1xKp0rpTVqR` |
 | **C-07** | `《C-07 震撼战鼓重拳出击》9.6s-信贷专用.mp3` | 9.6s · 44.1kHz | 强力战争鼓点 + 铜管齐鸣，硬核整治与破局冲击力 | 金融反诈/打击非法中介、重磅救市/贴息政策、硬核利率对比 | `1WuThXuo9Keuo_0_VoKZg0hNnWvFE7MVX` |
 | **C-08** | `《C-08 恢弘弦乐稳健推进》9.1s-信贷专用.mp3` | 9.1s · 44.1kHz | 史诗弦乐拉奏 + 稳健底鼓节奏，庄重可信赖 | 宏观信贷数据复盘、社融/房贷趋势分析、长期财务规划观点卡 | `1VRrHjTQz8ZZKij3NygiUjcmf2PDMK5gL` |
+
+## 九、2026-12-11 新增子文件夹曲库（T / S / B / M 系列 · 长曲）
+
+> SONG 于 2026-12-11 在 Drive `BGM` 文件夹下新增四个子文件夹，均为分钟级长曲，做快讯时按能量分析截取与片长匹配的递进/高潮段（loudnorm -15.5 LUFS，淡入 0.15s / 淡出 0.85s）。选曲时优先考虑新曲库，不要只盯 V 系列短卡点曲。
+
+### T 系列 · 科技电子（子文件夹 `1tggRBNoGWmVg2oJC-RiDbQvnGfUG_Hj4`）
+
+| 编号 | 曲目名称 | 时长 | Drive File ID |
+| :--- | :--- | :--- | :--- |
+| **T-01** | `《T-01 星际穿越管风琴递进》Cornfield Chase-2m07s.mp3` | 2m07s | `1VO0JoedRMCnVxV9TPNYBvit8RDfkXrsE` |
+| **T-02** | `《T-02 深邃暗潮电子律动》Deep End-3m14s.mp3` | 3m14s | `1TnWrMYkn-GKYodYlb3JzVm_WXMgSM4RS` |
+| **T-03** | `《T-03 赛博史诗电子推进》Icarus-4m36s.mp3` | 4m36s | `1Z254CAncjf8dhpTcJpqQS8NFQzVeFgHT` |
+| **T-04** | `《T-04 蓝调太空科技氛围》Just Blue Space-4m27s.mp3` | 4m27s | `1gAy_UJEwMXid2RSMYwU9ctd4hxSVyHvs` |
+| **T-05** | `《T-05 暗黑硬核低音电音》Morsmordre-3m39s.mp3` | 3m39s | `1XA6HagjZwWmAD0H1k_1xGahiCXBEqFTc` |
+
+> T-03 实测结构（2026-12-12，GPT-6.3 Astra 快讯 v3）：0–50s 中低能量铺垫，50–75s 递进，75–130s 高潮段（RMS 约 -12.5dB），135s 左右回落，165s 后再起高潮。20 秒级快讯可截 58.5–81.1s（递进→高潮）。
+
+### S 系列 · 史诗高潮（子文件夹 `1Z_lKI3TU94e3g7B9CIgYoggMIGo0JRv0`）
+
+| 编号 | 曲目名称 | 时长 | Drive File ID |
+| :--- | :--- | :--- | :--- |
+| **S-01** | `《S-01 大航海探索史诗》Age of Discovery-4m35s.mp3` | 4m35s | `1O1HLHOi8jNeZU4SxdqrlW8Q_rwPE7btC` |
+| **S-02** | `《S-02 悲壮升华史诗弦乐》Angels Will Rise-4m01s.mp3` | 4m01s | `1__Temx1HSF393lj5EfhgiKlZw-a8OjNB` |
+| **S-03** | `《S-03 传奇诞生高燃战歌》Becoming a Legend-5m44s.mp3` | 5m44s | `1uJnKS68fnkHEDAMdTtDjSO6x2VvxcN1r` |
+| **S-04** | `《S-04 宏大圣咏突破高潮》Gates of Heaven-3m33s.mp3` | 3m33s | `1Vw-XkoyWYIU40Di38KUe-ymdQjo4c6Lx` |
+| **S-05** | `《S-05 大国崛起时代序曲》向东方向西方-3m41s.mp3` | 3m41s | `1JG-LMsYqV2GGDTnjkVY2QgQqt1ueMsqP` |
+| **S-06** | `《S-06 航拍中国壮阔抒情》王备02-2-2m26s.mp3` | 2m26s | `1GqO2tFNzVrm0L-dGJo0IvSEK1sfxz8mq` |
+| **S-07** | `《S-07 航拍中国宏大主题》三分钟宣传片-3m25s.mp3` | 3m25s | `1R-Qu6XfTQHJ2yF6rZydpiR87V2Q_COfU` |
+
+### B 系列 · 治愈励志（子文件夹 `1oo3vRaGtw1Txj7rOq4neJof6BS4M20id`）
+
+| 编号 | 曲目名称 | 时长 | Drive File ID |
+| :--- | :--- | :--- | :--- |
+| **B-01** | `《B-01 治愈钢琴人物叙事》My Soul-3m49s.mp3` | 3m49s | `1fXuEg_ajMOeEGWYION9v8bCcL7vSxNHp` |
+| **B-02** | `《B-02 轻快明朗成长律动》My Sunset-5m20s.mp3` | 5m20s | `1-SzVDBFAt5hntMiLOon3HRi4eLRs6fxK` |
+| **B-03** | `《B-03 商业励志经典节拍》Time Back-4m05s.mp3` | 4m05s | `1a4a71aQTwotMcry3m5baYoxvCSiTwl1Y` |
+| **B-04** | `《B-04 坂本龙一沉思弦乐》Where Is Armo-2m26s.mp3` | 2m26s | `1cJPr2Rmu_EK6QCfqJ0HoEe8Avi85o_f8` |
+
+### M 系列 · 悬疑反转（子文件夹 `1gH_H_sLfL14-6qeEOmCtacycmuWtgrix`）
+
+| 编号 | 曲目名称 | 时长 | Drive File ID |
+| :--- | :--- | :--- | :--- |
+| **M-01** | `《M-01 登堂入室悬疑拨弦》Dans la maison-2m27s.mp3` | 2m27s | `1xQp2pLC5yQB87DRqYu5CQ45zCCGCDvSe` |
+| **M-02** | `《M-02 爆燃危机暗战重鼓》Deflagration-4m16s.mp3` | 4m16s | `1Q9DKwIbr0IPs5DFcTQH8HFiaa2pB-4Qx` |
+| **M-03** | `《M-03 危险布局潜行紧迫》Devising Dangerous Designs-2m32s.mp3` | 2m32s | `1mJkby3PUI0pjyI0SV5yMLJyevcf1PKEA` |
+| **M-04** | `《M-04 惊天反转神曲递进》Hello Zepp-3m02s.mp3` | 3m02s | `1hHhx_fEJzwqPweiqzziB5aDrraQjAX-T` |
+| **M-05** | `《M-05 特种行动商战博弈》Special Ops-2m43s.mp3` | 2m43s | `1mCTQT1I2kb5s4ENAZ1o2XgITTUdiJZMR` |
+| **M-06** | `《M-06 暗黑扭曲压迫推进》Twisted-4m46s.mp3` | 4m46s | `1eM0FPZ7XH_Ui-bd6F8NEM8Jyf00HC_OO` |
+| **M-07** | `《M-07 无间道经典悲情反转》再见police-0m44s.mp3` | 0m44s | `1yaEYP_pLqKti71tKd1Rd9H1ZhaGPlON-` |
