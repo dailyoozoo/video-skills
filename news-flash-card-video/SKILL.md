@@ -1,6 +1,6 @@
 ---
 name: news-flash-card-video
-description: Create 9:16 vertical silent breaking-news and tech/finance flash videos (7-22s) using the V2 Aurora-dark three-track engine (per-scene dynamic headlines, neon-framed full visuals/MP4 clips/upward K-line animations, minimal single-line or frameless bottom text, closing "我的观点" glass card) or classic V1 grid-card layout, paired with mood-matched BGM from the user's Google Drive BGM library (including V-series viral beat tracks). Use when the user gives a news topic or event and asks for a short vertical news video, silent news card video, "无口播新闻视频", "快讯视频", "突发新闻短视频", "滚动素材新闻视频", or "上方标题+中间素材+下方新闻内容".
+description: Create 9:16 vertical silent breaking-news and tech/finance flash videos (7-22s) using the V2 Aurora-dark three-track engine (per-scene dynamic headlines, neon-framed full visuals/MP4 clips/upward K-line animations, minimal single-line or frameless bottom text, optional closing "我的观点" glass card only when an opinion is actually called for) or classic V1 grid-card layout, paired with mood-matched BGM from the user's Google Drive BGM library (including V-series viral beat tracks). Use when the user gives a news topic or event and asks for a short vertical news video, silent news card video, "无口播新闻视频", "快讯视频", "突发新闻短视频", "滚动素材新闻视频", or "上方标题+中间素材+下方新闻内容".
 ---
 # news-flash-card-video (V2)
 
@@ -30,7 +30,14 @@ Use only when the user explicitly requests the classic dark architectural grid w
 ### Step 1: Fact-Check & Design a Multi-Act Hook
 
 1. Verify primary sources (official blogs, filings, GitHub, real-time stock data via `google_finance`).
-2. Structure the story with contrast/reversal and internet-native humor (e.g., CEO reversal hook -> counter-intuitive tech breakthrough -> real hardware/evidence -> upward-only dynamic K-line or demo video -> sharp "我的观点" closing card).
+2. Structure the story with contrast/reversal and internet-native humor (e.g., CEO reversal hook -> counter-intuitive tech breakthrough -> real hardware/evidence -> upward-only dynamic K-line or demo video -> optional sharp "我的观点" closing card, only when warranted; see Opinion Card Rule).
+
+### Opinion Card Rule (SONG, 2026-12-12)
+
+- The closing "我的观点" card is **optional, never mandatory**. Do not add it to every video by default.
+- **Intro / explainer / factual news videos** (e.g. introducing a new model, product, or feature): skip the opinion card unless the user asks for one. End on the last fact scene, an availability/pricing card, or a plain factual recap instead. Forcing an opinion onto an introduction only drags the pacing.
+- Add the opinion card only when the brief calls for a take: the user explicitly asks for 观点/点评, the story is controversy- or debate-driven, or there is a genuine judgment the user wants on record.
+- When in doubt, follow the user's request for that specific video; no request for an opinion means no opinion card.
 
 ### Step 2: Gather High-Impact Real Visuals & Dynamic Climax
 
