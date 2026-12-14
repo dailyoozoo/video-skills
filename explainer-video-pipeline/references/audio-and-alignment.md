@@ -37,3 +37,33 @@
 干声/音乐分别归一、侧链闪避、最终混音两遍归一。48kHz归一结果必须成为mux实际读取的母带，不能量完仍读归一前文件。默认编码后-16～-13 LUFS、真峰值≤-0.9 dBTP，按渠道调整；AAC编码后再次测量。
 
 母带补齐完整画面时长，淡出覆盖片尾，mux明确 `-t total_duration`。只改画面可复制旧编码音轨并验证流哈希一致，声音检查仅在对应输入与范围不变时复用。
+
+
+## 云端 BGM 曲库与扩充纯器乐池（优先轮换）
+
+- **BGM 根目录**：`https://drive.google.com/drive/folders/1yiT8Q3nVfj9nBoCTZoMYczSJ2D7QS-OD`
+- **曲库总标注与选曲指南**：`https://docs.google.com/document/d/1CPuTi4leOoQX1ji5kSK_m2IZBzJfg4RmnDZaGBAdpRs/edit`
+- **口播封禁黑名单**：严禁在口播视频使用 `V-06`（含英文女声）、`V-08`（含人声氛围）等带人声轨道。
+- **扩充纯器乐白名单（积极全池轮换，避免连期撞曲）**：
+  - **原根目录曲库**：`N`（资讯快讯）、`D`（深度访谈）、`H`（突破高光）、`E`（日常科普）、`O`（片尾）、`C`（信贷金融专用）、纯器乐 `V-01`/`V-02`/`V-04`/`V-05`/`V-09`。
+  - **`01_科技电子_T系列`**（`https://drive.google.com/drive/folders/1tggRBNoGWmVg2oJC-RiDbQvnGfUG_Hj4`，5 首）：`T-04 Just Blue Space`（动态仅 3.9dB，口播长铺底极稳）、`T-01 Cornfield Chase`（0:42起势/1:40–2:00高潮）、`T-02 Deep End`、`T-03 Icarus`、`T-05 Morsmordre`（暗黑重低音）。
+  - **`02_人物传记与商业_B系列`**（`https://drive.google.com/drive/folders/1oo3vRaGtw1Txj7rOq4neJof6BS4M20id`，4 首）：`B-02 My Sunset`（动态 3.5dB，明朗口播铺底）、`B-01 My Soul`（治愈钢琴）、`B-03 Time Back`（商业励志）、`B-04 Where Is Armo`（坂本龙一弦乐，原曲极轻 -29.0dB）。
+  - **`03_史诗高潮_S系列`**（`https://drive.google.com/drive/folders/1Z_lKI3TU94e3g7B9CIgYoggMIGo0JRv0`，7 首）：`S-01 Age of Discovery`（-27.0dB）、`S-02 Angels Will Rise`、`S-03 Becoming a Legend`（-6.9dB）、`S-04 Gates of Heaven`、`S-05 向东方向西方`（《大国崛起》-22.2dB）、`S-06 航拍中国02-2`（-21.0dB）、`S-07 航拍中国三分钟宣传片`。
+  - **`04_悬疑暗战_M系列`**（`https://drive.google.com/drive/folders/1gH_H_sLfL14-6qeEOmCtacycmuWtgrix`，7 首）：`M-01 Dans la maison`（-21.7dB 悬疑拨弦）、`M-02 Deflagration`（-8.2dB 重鼓）、`M-03 Devising Dangerous Designs`、`M-04 Hello Zepp`（反转神曲 2:14–2:34）、`M-05 Special Ops`、`M-06 Twisted`（-8.0dB 持续压迫）、`M-07 再见police`（44s 悲情反转/玩梗）。
+- **响度落差必检**：`B-04`/`S-01`/`S-05`/`M-01` 等交响原曲比 `S-03`/`T-02`/`M-02`/`M-06` 低 15–22 dB，混音前务必先单独归一音乐轨，再做 160ms 侧链闪避与 `loudnorm=I=-14.4:TP=-1.5:LRA=7`。
+
+
+### 2026-12-14 批次新增口播安全纯器乐（已人工听感核验零人声）
+
+- **`01_科技电子_T系列` 新增（现共 6 首）**：
+  - **`T-06 律动科技Trap铺底`**（`1vSha_M5w6qGKvlwd7SKNBjZLrRXuprWq`，58.1s，`-11.9 LUFS` / LRA 1.8，起势 3.2s / 变奏 52.2s）：温暖电钢前奏切入干脆 808 Chill Trap 律动，中频干净不抢人声，**30–60s 科技/财报口播一轨到底首选铺底**。
+- **V 系列新增纯器乐短曲（适配 22–31s 极速冲刺或章节高潮段）**：
+  - `V-11 急促弦乐重低音`（`1vHB7DBvsc_tYSNrkACBZQo6ARKLMuJAd`，11.1s，5 次爆款同款，宏观/权威突发）
+  - `V-12 科技脉冲贝斯`（`1-Wef0UntfI-eajHu5p5atIGXuJa3rlcu`，10.7s，8 次爆款同款，AI 产品/极客速报）
+  - `V-13 赛博暗黑合成器`（`1pFdP-wpv9KQLFRJDYA4h2p__F8AUrp3M`，16.5s，暗黑硬核科技演示）
+  - `V-14 轻快渐进科技电子`（`1ahD2YKe0uum7SAPxe1QBOKT5197KLuie`，15.1s，正面科技突破/开源科普）
+  - `V-15 重型摇滚铜管冲击`（`1HMRGWOdKx8GuDjP4V7KOmrUQnvvJEfoG`，8.5s，大厂官宣/暴涨冲击）
+  - `V-16 轻快爵士萨克斯`（`1FVkPL2ck0xMiLR3O2_Y67VOmXTOauZRn`，13.0s，轻松科技趣闻/反差叙事）
+  - `V-17 史诗战鼓铜管重击`（`1qL4qOK05vFBnv-V3UJ9PS5N0GNEb898F`，8.2s，3.8s 强落点政策/宏观转折）
+  - `V-18 暗黑电音重低音`（`1rOemShPh20lOiNhrR-_Yq-XO6cNUJOdO`，7.5s，高张力科研/大模型开源）
+  - `V-19 燃向电吉他摇滚`（`1771LlwjHVZK2W1lxvcUHdoko_qo8iCB-`，7.5s，硬核大佬金句/提气开场）

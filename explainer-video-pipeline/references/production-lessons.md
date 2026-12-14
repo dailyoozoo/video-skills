@@ -43,3 +43,11 @@
 10. **[纯器乐 BGM 与防爆响度]** 口播 100% 纯器乐轨道（封禁 `V-06`/`V-08`），160ms 侧链闪避 + 转折前 Beat-Drop，`loudnorm=I=-14.4:TP=-1.5:LRA=7` 稳过 `-0.9 dBTP` 真峰值红线。
 11. **[金句收口与关注页]** 倒数第二镜金句居中高置，末句“关注我…”切入原版关注页自然淡出。
 12. **[双重硬验收]** `inspect_video.py` 全项 `PASS` + `view_file` 目检最终编码 MP4 的 12 帧接触表无误后方可交付。
+
+
+---
+
+## 四、2026-12-11 云端素材与扩充 BGM 同步备忘
+
+- **优先查表取人物与 B-roll**：动工前先查 [people_素材场景标注索引表](https://docs.google.com/spreadsheets/d/1yz6Q7y_nUAXn4OYzKjf5JxvmhoDA7ENJKmXz-M9cqfI/edit)（目录 [people/](https://drive.google.com/drive/folders/1S3U2YOmDXOaFvkChbH7IgBqLAmxVvpAd)），`>10 MB` 视频用 `drive.usercontent.google.com` 直链拉取；严肃新闻轻松/反转节点可择优插 2–4s `玩梗/点缀可用` 短片。
+- **BGM 全池轮换 + 响度归一**：在原 `N/D/H/E/O/V/C` 基础上扩充 `T / B / S / M` 四大系列 23 首纯器乐（详见 [BGM 精细化曲库标注与选曲指南](https://docs.google.com/document/d/1CPuTi4leOoQX1ji5kSK_m2IZBzJfg4RmnDZaGBAdpRs/edit)），混音前务必单独归一极轻原曲（如 `B-04`/`S-01`/`S-05`/`M-01`）后再进 `loudnorm=I=-14.4:TP=-1.5:LRA=7`。

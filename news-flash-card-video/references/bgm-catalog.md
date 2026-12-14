@@ -144,3 +144,20 @@
 | **M-05** | `《M-05 特种行动商战博弈》Special Ops-2m43s.mp3` | 2m43s | `1mCTQT1I2kb5s4ENAZ1o2XgITTUdiJZMR` |
 | **M-06** | `《M-06 暗黑扭曲压迫推进》Twisted-4m46s.mp3` | 4m46s | `1eM0FPZ7XH_Ui-bd6F8NEM8Jyf00HC_OO` |
 | **M-07** | `《M-07 无间道经典悲情反转》再见police-0m44s.mp3` | 0m44s | `1yaEYP_pLqKti71tKd1Rd9H1ZhaGPlON-` |
+
+## 十、2026-12-14 批次新增实战爆款纯器乐（V-11 ~ V-19 & T-06）
+
+全部经人工逐首试听核验（零口播/零歌词干扰，48kHz 立体声 192kbps），已入库 Google Drive 并同步至 [BGM 精细化曲库标注与选曲指南](https://docs.google.com/document/d/1CPuTi4leOoQX1ji5kSK_m2IZBzJfg4RmnDZaGBAdpRs/edit)：
+
+| 编号 | 曲目名称 | 时长 | 响度（LRA） | 高潮 / 落点 | 情绪与音色标签（适用场景） | Drive File ID |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **T-06** | `《T-06 律动科技Trap铺底》58.1s-AI.Easy精选.mp3` | 58.1s | -11.9 LUFS (1.8) | 起势 3.2s / 变奏 52.2s | 温暖电钢前奏切入干脆 808 Chill Trap（20–58s 长图文故事 / 30–60s 口播铺底；位于 `01_科技电子_T系列`） | `1vSha_M5w6qGKvlwd7SKNBjZLrRXuprWq` |
+| **V-11** | `《V-11 急促弦乐重低音》11.1s-5次爆款同款.mp3` | 11.1s | -14.0 LUFS (1.9) | 高潮 7.7s | 紧迫拨弦弦乐 + 低音脉冲，跨博主 5 次复用（宏观财经、科技权威突发首选） | `1vHB7DBvsc_tYSNrkACBZQo6ARKLMuJAd` |
+| **V-12** | `《V-12 科技脉冲贝斯》10.7s-8次爆款同款.mp3` | 10.7s | -11.3 LUFS (0.5) | 高潮 5.7s | 干脆弹性合成器贝斯琶音 + 四拍底鼓，跨博主 8 次复用（AI 产品速报万金油） | `1-Wef0UntfI-eajHu5p5atIGXuJa3rlcu` |
+| **V-13** | `《V-13 赛博暗黑合成器》16.5s-GeekTechs同款.mp3` | 16.5s | -11.3 LUFS (0.4) | 高潮 6.5s | 暗黑推进感 Synthwave 模拟贝斯（12–18s AI 工具流 / 硬核架构演示） | `1pFdP-wpv9KQLFRJDYA4h2p__F8AUrp3M` |
+| **V-14** | `《V-14 轻快渐进科技电子》15.1s-GeekTechs同款.mp3` | 15.1s | -11.3 LUFS (0.7) | 高潮 5.3s | 明亮渐进电子和弦 + 轻快底鼓（12–16s 正面科技突破 / 开源硬件利好） | `1ahD2YKe0uum7SAPxe1QBOKT5197KLuie` |
+| **V-15** | `《V-15 重型摇滚铜管冲击》8.5s-风口财经同款.mp3` | 8.5s | -11.6 LUFS (1.0) | 高潮 4.8s | 0.0s 即爆的重型铜管 + 电吉他摇滚（7–9s 大厂官宣 / 股价暴涨强情绪快讯） | `1HMRGWOdKx8GuDjP4V7KOmrUQnvvJEfoG` |
+| **V-16** | `《V-16 轻快爵士萨克斯》13.0s-AI奇点同款.mp3` | 13.0s | -11.2 LUFS (3.0) | 高潮 2.4s | 轻快放克铜管 + 爵士萨克斯（10–14s 科技趣闻 / 大佬言论 / 反差感快讯） | `1FVkPL2ck0xMiLR3O2_Y67VOmXTOauZRn` |
+| **V-17** | `《V-17 史诗战鼓铜管重击》8.2s-风口财经同款.mp3` | 8.2s | -12.2 LUFS (2.6) | Drop 3.8s | 3.2s 蓄力停顿后 3.8s 战鼓铜管重击（央行政策 / 重磅宏观数据精准卡点） | `1qL4qOK05vFBnv-V3UJ9PS5N0GNEb898F` |
+| **V-18** | `《V-18 暗黑电音重低音》7.5s-AI.Easy榜一同款.mp3` | 7.5s | -10.9 LUFS (0.4) | 高潮 4.4s | 暗黑 Phonk 重低音底鼓（6–8s 颠覆性科研 / 大模型开源高张力快讯） | `1rOemShPh20lOiNhrR-_Yq-XO6cNUJOdO` |
+| **V-19** | `《V-19 燃向电吉他摇滚》7.5s-GeekTechs榜一同款.mp3` | 7.5s | -11.0 LUFS (0.6) | 高潮 5.2s | 高燃失真主音电吉他 Riff（6–8s 硬核大佬金句 / 极客宣言） | `1771LlwjHVZK2W1lxvcUHdoko_qo8iCB-` |

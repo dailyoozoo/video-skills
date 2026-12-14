@@ -14,7 +14,6 @@ Windows传递中文脚本时优先保存为UTF-8文件再执行；PowerShell管�
 skills/explainer-video-pipeline-skill/
   assets/fonts/NotoSansSC.ttf         永久共享中文字体
   assets/outro_frames/outro_001..054  永久共享原版关注页片尾序列（零拷贝直出）
-  references/production-sop.md        端到端生产与 Google Drive 归档 SOP
   scripts/
     tts_charon.mjs                    共享一次性 Charon 配音 CLI
     card_templates.mjs                共享 Mode A 海报 / 暖金金句模板
@@ -43,7 +42,7 @@ video_jobs/
     review/v01/                       17 项技术报告与逐镜中点抽帧图
 ```
 
-完整 6 阶段生产流水线与云端归档流程见 [全流程生产与云端归档 SOP](production-sop.md)。不要把凭据或原始 API 密钥推入公开仓库。
+端到端流程以根目录 `SKILL.md`、`VIDEO_PRODUCTION_MEMORY.md` 与 `AI_SHORT_VIDEO_SOP_MANUAL.md` 为准。不要把凭据或原始 API 密钥推入公开仓库。
 
 ## 时间轴契约
 
@@ -84,3 +83,25 @@ python scripts/inspect_video.py video_jobs/my-news/output/news-v01.mp4 --timelin
 给agent当前README、批准正文/范围、交付清单、真实素材位置、配置与有效报告。让它先核对最新成片和输入指纹，报告当前阶段，然后完成下一项缺失工作。缺凭据只阻碍对应外部调用，已有音频可用时先复用。
 
 留存命令、工具版本、音色、模型、输入哈希与限制；声音确认绑定具体范围。下次修改只让受影响阶段失效，不能把历史“待验收”当作需要全片重做，也不能把旧版“已看”当新版已验收。
+
+## 交接指纹（job.json）
+
+每个 job 可在根目录维护 `job.json` 记录平台、画幅、分辨率、fps、当前阶段与关键输入指纹（朗读稿、干声、timeline 的 SHA-256）。交接时先核对指纹再续跑；指纹变化只让受影响阶段失效。示例字段：`project_id`、`style`、`aspect_ratio`、`resolution`、`fps`、`status`、`fingerprints{spoken_text_sha256,audio_sha256,timeline_sha256}`。
+
+> 注意：2026-12-14 更新包里的 agent-handoff 示例命令（`--font-path` / `--out-ass` / `--audio` / `--out` / `--video` / `--out-dir`）与本包实际脚本不符，未予采用；以上文“实际命令”与脚本 `--help` 为准。
+
+```json
+{
+  "project_id": "news-20261110-01",
+  "style": "news-style",
+  "aspect_ratio": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 30,
+  "status": "aligned",
+  "fingerprints": {
+    "spoken_text_sha256": "...",
+    "audio_sha256": "...",
+    "timeline_sha256": "..."
+  }
+}
+```

@@ -15,3 +15,17 @@
 - 机制图、工作流和解剖动画属于解释素材。数字、Logo、准确名称与字幕后期排版，避免生成模型画错字。占位只出现在制作预览，交付前解决。
 
 每项asset关联来源、claim、原文件、哈希、许可/使用依据、取材方式与镜头。能下载不等于有发布授权；按实际材料核对权利。音乐署名随来源文档与发布简介提供，账号风格无法容纳画内署名时换许可合适的材料。
+
+
+## 云端人物与通用视频素材库（优先调用）
+
+制作科技/AI/商业讲解视频与封面时，**先查云端人物素材索引表，库里没有再上网搜**：
+
+- **共享根目录**：`https://drive.google.com/drive/folders/1nQgsXjZQ-aXmOSSIB4C8dv0im34Iu5N6`
+- **人物素材库 (`people/`)**：`https://drive.google.com/drive/folders/1S3U2YOmDXOaFvkChbH7IgBqLAmxVvpAd`
+- **60 项精细标注索引表 (`people_素材场景标注索引表`)**：`https://docs.google.com/spreadsheets/d/1yz6Q7y_nUAXn4OYzKjf5JxvmhoDA7ENJKmXz-M9cqfI/edit`
+  - 状态分层：**31 项可直接用**、**7 项需裁切/慎用**、**11 项玩梗/点缀可用**、**11 项已隔离至 `_待清理_重复与低清`**（`1_fN7-GsFBtEra9sW0Hw6LhDBMMJI_4Xe`）。
+  - 人物目录：`jensen_huang`、`elon_musk`、`sam_altman`、`donald_trump`、`liang_wenfeng`、`ray_dalio`（待补）、`dario_amodei`（`1xYOIN1C4UIQ-_AphdySWHkfD0iqKl0q8`，含 `videos/` 内 1080p 60 Minutes 访谈）。
+  - 通用玩梗与空镜：`_通用玩梗与空镜`（`1_5GvH-WebwQPnm3tJUkcaYTJh5dJHEFy`，含多大佬 AI 恶搞短片及 Perplexity/NVIDIA 大堂实拍）。
+- **超过 10 MB 视频直链下载**：在沙箱内直接通过 `https://drive.usercontent.google.com/download?id=<FILE_ID>&export=download&confirm=t`（携带 `Google-Agent` User-Agent）拉取大于 10 MB 的 Drive 视频片段。
+- **AI 恶搞片段使用规范**：在严肃新闻中的轻松、调侃或反转节点，可择优穿插 2–4 秒 `玩梗/点缀可用` 片段提升传播度，并由口播或字幕清晰交代语境，绝不将其冒充为真实新闻实拍。
