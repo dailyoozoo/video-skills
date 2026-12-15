@@ -64,6 +64,17 @@ Never synthesize BGM locally with Python or ffmpeg tones. Read `references/bgm-c
 
 **Mandatory Loudness Normalization**: Orchestral/cinematic tracks (`B-04`, `S-01`, `S-05`, `M-01`) are mastered much quieter (`-21` to `-29 dB`) than electronic/epic tracks (`S-03`, `T-02`, `M-02`, `M-06` at `-6.9` to `-8.5 dB`). Always normalize to `-15.5` to `-16 LUFS` (`loudnorm=I=-15.5:TP=-1.5:LRA=11`) at 48kHz stereo with crisp fade-in (`0.10-0.18s`) and fade-out (`0.75-0.85s`).
 
+### Benchmark Execution Rules (verified against competitor originals, 2026-12-15)
+
+These came from frame-by-frame checks of the collected competitor videos (风口财经 / AI奇点观测局 / AI.Easy / GeekTechs). They override looser wording elsewhere in this skill:
+
+1. **Look at the keyframes first**: before rendering, open the matching `references/style-keyframes/B*.jpg` and build to that layout. Do not invent a layout from the text rules alone; deliver only after a side-by-side check against the benchmark.
+2. **Fixed title**: in benchmark styles (B1/B2/B3) the 2–3 line headline + strip stay identical from first frame to last; only the center stage changes. Per-scene changing headlines belong only to the V2 Aurora engine mode.
+3. **Center pace ~1s per visual**: a 6–9s flash carries 7–9 center visuals. A 2s+ static scene reads as a slideshow next to competitors.
+4. **Real visuals first, designed cards last**: person / screenshot / demo recording / chart for every center slot. Before drawing a card, search reviews and official demos for GIFs or screen recordings of the actual product in use. Designed cards only for big numbers and option lists that have no real visual.
+5. **Bottom block is persistent**: FACT CHECKED 5 lines (or the bottom paragraph) stay on screen the whole video, optionally highlighting the current line. Never show it for only one scene.
+6. **Platform safe zone (9:16)**: all key text ends above **85% of frame height** (y ≤ 1632 on 1080×1920); the bottom 15% is platform caption/music UI. Keep key text left of x=880 to clear the right interaction rail. Competitors measured: AI奇点 bottom block ends ~87%, AI.Easy ~80%, 风口财经 ~82%. 3:4 avoids this by centering, which is why GeekTechs can write to the edge.
+
 ### Step 4: Render & Inspect
 
 1. Prepare a V2 JSON config (see `references/config_v2_template.json`) and run:
