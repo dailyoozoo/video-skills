@@ -71,6 +71,7 @@ python scripts/render_cover_pillow.py --backdrop <衬底图> --config <json> --o
 | 路径 | 用途 |
 |---|---|
 | `scripts/render_cover_pillow.py` | 极简两行渲染器（四比例一次出齐 + preview_all） |
+| `scripts/render_benchmark_pop_comic.py` | 波普撕纸网点渲染器（体系B，2026-12-17 新增）：四行倾斜刷痕标题 + 发光倾斜主视觉卡 + 指标条，四比例一次出齐 + 180px 缩略图 + preview_sheet |
 | `scripts/render_benchmark_slash_neon.py` | 高点击斜切霓虹刷痕 + 3D 透视对比卡片渲染器（默认无通用角标，支持可选 `--channel-name`） |
 | `scripts/render_news_cover.py` | 新闻四层渲染器（route_a~d，依赖 numpy） |
 | `scripts/strip_badge.py` | AI 生图洗角标 + 裁比例（支持 --extend-bottom/--crop-top/--lift） |
@@ -82,6 +83,9 @@ python scripts/render_cover_pillow.py --backdrop <衬底图> --config <json> --o
 | `references/assets-sample/config_minimal_two_line.json` | 极简渲染器最小配置示例 |
 
 ## 注意
+
+- `render_news_cover.py` 字体路径写死 Windows（`C:/Windows/Fonts/...`）且证据卡文案写死 BIS 示例，Linux 上直接跑会报错/出错误文案。跑前在本地副本把字体换成 NotoSansCJK-Bold.ttc（index=2）并把证据卡文案改成本片内容，不要改 skill 原文件冒充上游修复（2026-12-17 劲牌封面实测）。
+- 做封面前先查 SONG 的 Drive skill 文件夹有没有比本地更新的 video-cover-kit zip，有则三方合并（保留本地独有规则与字体修复）再渲染（2026-12-17 本地漏装波普渲染器教训）。
 
 - 依赖：Python 3 + Pillow（`render_news_cover.py` 另需 numpy）；中文字体用系统字体（Windows 微软雅黑/Noto Sans SC，脚本内置候选链，跨平台说明见 `references/renderer-config.md`）。
 - 本包不含发布上传链路；封面与文案交付后由发布工具（如 autopub）另行消费，文案 MD 中的代码块格式已与其解析器兼容。

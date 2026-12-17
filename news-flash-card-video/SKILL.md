@@ -75,6 +75,20 @@ These came from frame-by-frame checks of the collected competitor videos (风口
 5. **Bottom block is persistent**: FACT CHECKED 5 lines (or the bottom paragraph) stay on screen the whole video, optionally highlighting the current line. Never show it for only one scene.
 6. **Platform safe zone (9:16)**: all key text ends above **85% of frame height** (y ≤ 1632 on 1080×1920); the bottom 15% is platform caption/music UI. Keep key text left of x=880 to clear the right interaction rail. Competitors measured: AI奇点 bottom block ends ~87%, AI.Easy ~80%, 风口财经 ~82%. 3:4 avoids this by centering, which is why GeekTechs can write to the edge.
 
+### 劲牌十版教训 (SONG corrections, 2026-12-17)
+
+One news item went v1-v10 because each fix changed the layout without first measuring the competitor or completing the material inventory. These rules are hard gates, checked before the first render:
+
+1. **Measure the competitor's motion, not just its layout**: scene count and seconds per scene, camera direction and speed, how text enters (eased fade-rise vs hard cut), what stays pinned. A 13s competitor with 4 scenes at ~3s each is not a 12-scene 1s-cut flash; copying its skin at the wrong rhythm reads as a shaking slideshow. Whole-page zoom/pan that moves title and bottom text is banned; the frame stays pinned, only the center visual moves, single direction, slow.
+2. **Complete the material inventory before designing**: pull every image from the source article(s) and list them; search for the people, workplace, product, building and posts the story names. State plainly how many real images exist (劲牌 had exactly 3 public ones) instead of padding. One asset, one use: never reuse the same image across scenes, and check embedded content — a meeting photo containing the same PPT slide counts as a duplicate.
+3. **Never fabricate social proof**: employee/comment cards use real screenshots or verbatim quotes with source named. Re-titling one screenshot as three different evaluations is fabrication, even if the words are real. If real screenshots do not exist, say so and design around it.
+4. **Choose narrative vs fixed frame by the story**: policy + numbers + emotion stories get multi-act progression (hook -> policy -> the math -> real voices -> question); the fixed-frame FACT layout is for pure fast facts. Do not default to the fixed frame because it is easier. When the story has a calculable angle (headcount x raise vs revenue), compute it from verified figures and show the math; never copy a competitor's unverified number.
+5. **Present assets whole**: screenshots, bottles and posts that carry readable content are contain-fitted (blurred backdrop + full original), never cover-cropped into truncation.
+6. **Animation is eased, frame-rendered**: text and cards fade in with a slight rise and easing; data bars grow smoothly. Hard-cut appearance reads as broken.
+7. **Safe zone checked per scene**: every scene's lowest key text ends above 85% height and left of x=880, including closing questions and bottom lines, verified on rendered frames, not assumed from the template.
+8. **Cover is its own skill, latest version**: covers come from `video-cover-kit` SOP, never a cropped video frame. Before making covers, check SONG's Drive skill folder for a newer cover-kit zip than the installed one and merge it three-way (preserve local-only rules and fixes) before rendering.
+9. **Delivery folder holds only the live version**: superseded videos/covers/copy move to an archive outside the delivery folder the moment a new version ships; the copy file header names the current film and cover set. A folder with v1-v10 invites posting the wrong file.
+
 ### Step 4: Render & Inspect
 
 1. Prepare a V2 JSON config (see `references/config_v2_template.json`) and run:
@@ -83,6 +97,6 @@ These came from frame-by-frame checks of the collected competitor videos (风口
 2. Verify via `ffprobe` (`1080x1920` or `1080x1440`, `30/1 fps`, `h264 yuv420p`, `aac 48kHz stereo`) and `volumedetect` (`mean_volume` `-15` to `-19 dB`, `max_volume <= -1.0 dB`).
 3. Visually inspect every scene frame (`scene_01.png` .. `scene_0N.png`) to confirm zero clipping, crisp framing, and clean bottom/right safe zone before delivering.
 
-- **视觉关键帧与云盘样片索引**：内置 4 套核心风格 3 段关键帧拼图位于 `references/style-keyframes/B1..B4*.jpg`，精选 8 条云盘样片直链与看点索引见 `references/reference-benchmarks.md`（平时按文字规则快速出片，需校准版式质感或复刻节奏时按需查看）。
+- **视觉关键帧与云盘样片索引**：内置 4 套核心风格 3 段关键帧拼图位于 `references/style-keyframes/B1..B4*.jpg`，精选 8 条云盘样片直链与看点索引见 `references/reference-benchmarks.md`（出片前必看对应 B* 关键帧并按其版式做，交付前逐项对照，见上方 Benchmark Execution Rules 第 1 条；云盘样片索引用于校准版式质感与节奏）。
 
 - **动工前找角度与 5 维自评门禁**：收到选题/新闻后，先按 `references/reference-benchmarks.md` 的 4 招找角度法切出 2–3 个候选角度，按「反差/突发情绪张力、具象结果、微信群转发欲、破圈锚点、画面实证硬度」（各 20 分，满分 100）自评打分；85+ 主推，<70 标红换角或劝退，给出最高分角度与开场钩子后再进入渲染。
